@@ -1,0 +1,10 @@
+make: Nothing to be done for 'all'.
+best=4 i=3 j=5 checksum=53 time=3.31e-07
+PASS: 10x10
+best=22 i=356 j=813 checksum=1026557 time=0.00133689
+PASS: 1000x1000
+best=24 i=1994 j=2135 checksum=6187447 time=0.00781209
+PASS: 2000x3000
+best=32 i=4969 j=18131 checksum=411094352 time=0.545432
+PASS: 20000x20000
+All sequential tests passed.
