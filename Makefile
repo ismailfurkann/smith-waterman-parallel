@@ -2,12 +2,15 @@
 CXX = g++
 CXXFLAGS = -O3 -std=c++17 -fopenmp
 
-all: sequential
+all: sequential openmp_diagonal
 
 sequential: src/sequential/main.cpp
 	$(CXX) $(CXXFLAGS) $< -o $@
 
+openmp_diagonal: src/openmp/diagonal.cpp
+	$(CXX) $(CXXFLAGS) $< -o $@
+
 clean:
-	rm -f sequential
+	rm -f sequential openmp_diagonal
 
 .PHONY: all clean

@@ -1,0 +1,108 @@
+N=20000 M=20000 ID=1005699
+Program: sequential, Threads: 1
+Run 1
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.580345
+Run 2
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.58427
+Run 3
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.54606
+Run 4
+Peak memory: 4608 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.542141
+Run 5
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.5301
+Median time: 0.54606 seconds
+Program: openmp_diagonal, Threads: 1
+Run 1
+Peak memory: 4728 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.722592
+Run 2
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.738226
+Run 3
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.729198
+Run 4
+Peak memory: 4832 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.736307
+Run 5
+Peak memory: 4828 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.735215
+Median time: 0.735215 seconds
+SUMMARY: Threads=1 Median=0.735215 Speedup=0.7427 Efficiency=74.27% GCUPS=0.544059
+Program: openmp_diagonal, Threads: 2
+Run 1
+Peak memory: 4600 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.396231
+Run 2
+Peak memory: 4728 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.436769
+Run 3
+Peak memory: 4708 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.395786
+Run 4
+Peak memory: 4712 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.638468
+Run 5
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.424814
+Median time: 0.424814 seconds
+SUMMARY: Threads=2 Median=0.424814 Speedup=1.2854 Efficiency=64.27% GCUPS=0.941589
+Program: openmp_diagonal, Threads: 4
+Run 1
+Peak memory: 4608 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.312631
+Run 2
+Peak memory: 4716 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.268186
+Run 3
+Peak memory: 4588 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.248631
+Run 4
+Peak memory: 4716 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.296241
+Run 5
+Peak memory: 4716 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.234402
+Median time: 0.268186 seconds
+SUMMARY: Threads=4 Median=0.268186 Speedup=2.0361 Efficiency=50.90% GCUPS=1.491502
+Program: openmp_diagonal, Threads: 8
+Run 1
+Peak memory: 4728 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.228825
+Run 2
+Peak memory: 4728 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.221429
+Run 3
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.210427
+Run 4
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.217977
+Run 5
+Peak memory: 4472 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.227244
+Median time: 0.221429 seconds
+SUMMARY: Threads=8 Median=0.221429 Speedup=2.4661 Efficiency=30.83% GCUPS=1.806448
+Program: openmp_diagonal, Threads: 16
+Run 1
+Peak memory: 4728 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.709102
+Run 2
+Peak memory: 4604 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=1.15233
+Run 3
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=1.25498
+Run 4
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=1.01035
+Run 5
+Peak memory: 4600 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=1.0822
+Median time: 1.0822 seconds
+SUMMARY: Threads=16 Median=1.082200 Speedup=0.5046 Efficiency=3.15% GCUPS=0.369617

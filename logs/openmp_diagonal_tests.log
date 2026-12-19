@@ -1,0 +1,32 @@
+make: 'sequential' is up to date.
+make: 'openmp_diagonal' is up to date.
+PASS: 10x10, ID=0, Threads=4
+PASS: 1000x1000, ID=0, Threads=4
+PASS: 2000x3000, ID=0, Threads=4
+PASS: 20000x20000, ID=0, Threads=4
+PASS: 1000x1000, ID=1005699, Threads=1
+PASS: 1x1, ID=0, Threads=1
+PASS: 1x17, ID=1005699, Threads=1
+PASS: 17x1, ID=1005699, Threads=1
+PASS: 37x53, ID=1005699, Threads=1
+PASS: 1000x1000, ID=1005699, Threads=2
+PASS: 1x1, ID=0, Threads=2
+PASS: 1x17, ID=1005699, Threads=2
+PASS: 17x1, ID=1005699, Threads=2
+PASS: 37x53, ID=1005699, Threads=2
+PASS: 1000x1000, ID=1005699, Threads=4
+PASS: 1x1, ID=0, Threads=4
+PASS: 1x17, ID=1005699, Threads=4
+PASS: 17x1, ID=1005699, Threads=4
+PASS: 37x53, ID=1005699, Threads=4
+PASS: 1000x1000, ID=1005699, Threads=8
+PASS: 1x1, ID=0, Threads=8
+PASS: 1x17, ID=1005699, Threads=8
+PASS: 17x1, ID=1005699, Threads=8
+PASS: 37x53, ID=1005699, Threads=8
+PASS: 1000x1000, ID=1005699, Threads=16
+PASS: 1x1, ID=0, Threads=16
+PASS: 1x17, ID=1005699, Threads=16
+PASS: 17x1, ID=1005699, Threads=16
+PASS: 37x53, ID=1005699, Threads=16
+All OpenMP diagonal tests passed.
