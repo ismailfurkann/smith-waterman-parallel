@@ -1,0 +1,188 @@
+N=20000 M=20000 ID=1005699 Tile=256
+Program: sequential, Threads: 1
+Run 1
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.560832
+Run 2
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.565828
+Run 3
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.538902
+Run 4
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.533968
+Run 5
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.534498
+BASELINE: Sequential=0.538902 seconds
+Program: openmp_diagonal, Threads: 1
+Run 1
+Peak memory: 4728 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.737272
+Run 2
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.736066
+Run 3
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.86687
+Run 4
+Peak memory: 4728 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.777056
+Run 5
+Peak memory: 4728 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.79656
+SUMMARY: Program=openmp_diagonal Threads=1 Median=0.777056 Speedup=0.6935 Efficiency=69.35% GCUPS=0.514763
+Program: openmp_diagonal, Threads: 2
+Run 1
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.413
+Run 2
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.415599
+Run 3
+Peak memory: 4580 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.384501
+Run 4
+Peak memory: 4600 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.383479
+Run 5
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.402576
+SUMMARY: Program=openmp_diagonal Threads=2 Median=0.402576 Speedup=1.3386 Efficiency=66.93% GCUPS=0.993601
+Program: openmp_diagonal, Threads: 4
+Run 1
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.222026
+Run 2
+Peak memory: 4608 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.300906
+Run 3
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.330335
+Run 4
+Peak memory: 4712 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.302031
+Run 5
+Peak memory: 4716 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.240977
+SUMMARY: Program=openmp_diagonal Threads=4 Median=0.300906 Speedup=1.7909 Efficiency=44.77% GCUPS=1.329319
+Program: openmp_diagonal, Threads: 8
+Run 1
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.294513
+Run 2
+Peak memory: 4728 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.235949
+Run 3
+Peak memory: 4728 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.22714
+Run 4
+Peak memory: 4600 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.220249
+Run 5
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.213392
+SUMMARY: Program=openmp_diagonal Threads=8 Median=0.227140 Speedup=2.3726 Efficiency=29.66% GCUPS=1.761028
+Program: openmp_diagonal, Threads: 16
+Run 1
+Peak memory: 4728 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=2.37393
+Run 2
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=1.38135
+Run 3
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=1.6652
+Run 4
+Peak memory: 4604 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=3.49014
+Run 5
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=2.50147
+SUMMARY: Program=openmp_diagonal Threads=16 Median=2.373930 Speedup=0.2270 Efficiency=1.42% GCUPS=0.168497
+Program: openmp_tiled, Threads: 1
+Run 1
+Peak memory: 4992 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.499606
+Run 2
+Peak memory: 4992 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.492243
+Run 3
+Peak memory: 4992 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.497797
+Run 4
+Peak memory: 4992 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.494301
+Run 5
+Peak memory: 4992 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.497738
+SUMMARY: Program=openmp_tiled Threads=1 Median=0.497738 Speedup=1.0827 Efficiency=108.27% GCUPS=0.803636
+Program: openmp_tiled, Threads: 2
+Run 1
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.261567
+Run 2
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.261604
+Run 3
+Peak memory: 4992 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.263036
+Run 4
+Peak memory: 4992 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.257395
+Run 5
+Peak memory: 4992 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.257619
+SUMMARY: Program=openmp_tiled Threads=2 Median=0.261567 Speedup=2.0603 Efficiency=103.01% GCUPS=1.529245
+Program: openmp_tiled, Threads: 4
+Run 1
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.166416
+Run 2
+Peak memory: 4992 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.196994
+Run 3
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.140394
+Run 4
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.157279
+Run 5
+Peak memory: 4992 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.179065
+SUMMARY: Program=openmp_tiled Threads=4 Median=0.166416 Speedup=3.2383 Efficiency=80.96% GCUPS=2.403615
+Program: openmp_tiled, Threads: 8
+Run 1
+Peak memory: 4992 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.135278
+Run 2
+Peak memory: 4992 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.134144
+Run 3
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.135808
+Run 4
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.133061
+Run 5
+Peak memory: 4992 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.191945
+SUMMARY: Program=openmp_tiled Threads=8 Median=0.135278 Speedup=3.9837 Efficiency=49.80% GCUPS=2.956874
+Program: openmp_tiled, Threads: 16
+Run 1
+Peak memory: 4992 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.157895
+Run 2
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.26477
+Run 3
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.224609
+Run 4
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.139394
+Run 5
+Peak memory: 4992 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.137354
+SUMMARY: Program=openmp_tiled Threads=16 Median=0.157895 Speedup=3.4130 Efficiency=21.33% GCUPS=2.533329

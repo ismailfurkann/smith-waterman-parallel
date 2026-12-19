@@ -1,0 +1,104 @@
+N=20000 M=20000 ID=1005699 Threads=8
+Reference: best=59 i=8214 j=8263 checksum=866674980 time=0.53659
+Tile size: 8
+Run 1
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.172287
+Run 2
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.170302
+Run 3
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.174802
+Run 4
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.168832
+Run 5
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.230322
+TILE_SUMMARY: Tile=8 Median=0.172287 GCUPS=2.321707
+Tile size: 16
+Run 1
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.178574
+Run 2
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.152266
+Run 3
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.146629
+Run 4
+Peak memory: 4608 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.14252
+Run 5
+Peak memory: 4992 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.147069
+TILE_SUMMARY: Tile=16 Median=0.147069 GCUPS=2.719812
+Tile size: 32
+Run 1
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.135884
+Run 2
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.137218
+Run 3
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.125831
+Run 4
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.127067
+Run 5
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.132659
+TILE_SUMMARY: Tile=32 Median=0.132659 GCUPS=3.015250
+Tile size: 64
+Run 1
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.130231
+Run 2
+Peak memory: 4992 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.128206
+Run 3
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.135006
+Run 4
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.133471
+Run 5
+Peak memory: 4992 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.132083
+TILE_SUMMARY: Tile=64 Median=0.132083 GCUPS=3.028399
+Tile size: 128
+Run 1
+Peak memory: 4992 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.126366
+Run 2
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.127546
+Run 3
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.153235
+Run 4
+Peak memory: 4992 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.14235
+Run 5
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.130445
+TILE_SUMMARY: Tile=128 Median=0.130445 GCUPS=3.066426
+Tile size: 256
+Run 1
+Peak memory: 4992 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.128999
+Run 2
+Peak memory: 4992 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.128971
+Run 3
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.124923
+Run 4
+Peak memory: 4864 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.127464
+Run 5
+Peak memory: 4736 KiB
+best=59 i=8214 j=8263 checksum=866674980 time=0.129458
+TILE_SUMMARY: Tile=256 Median=0.128971 GCUPS=3.101472
