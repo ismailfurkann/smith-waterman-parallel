@@ -5,7 +5,7 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 
-make
+make sequential
 
 run_test() {
     N=$1

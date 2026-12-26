@@ -1,0 +1,9 @@
+Full range model:
+Alpha: -3.775636135995e-05 seconds
+Beta: 2.042508336082e-10 seconds/byte
+
+Pipeline range model (1 B - 32 KiB):
+Alpha: 3.582523417828e-07 seconds
+Beta: 1.840676971309e-10 seconds/byte
+Latency: 0.358252 microseconds
+Bandwidth: 5.432784 GB/s

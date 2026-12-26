@@ -1,0 +1,119 @@
+ID=1005699 repetitions=5
+MPI launcher: mpirun --bind-to none
+CUDA flags override: -O3 -std=c++17 -arch=sm_86
+2026-12-26T00:23:05+01:00
+Linux DESKTOP-8OHSNH3 6.6.87.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025 x86_64 GNU/Linux
+Architecture:                         x86_64
+CPU op-mode(s):                       32-bit, 64-bit
+Address sizes:                        48 bits physical, 48 bits virtual
+Byte Order:                           Little Endian
+CPU(s):                               16
+On-line CPU(s) list:                  0-15
+Vendor ID:                            AuthenticAMD
+Model name:                           AMD Ryzen 7 5800H with Radeon Graphics
+CPU family:                           25
+Model:                                80
+Thread(s) per core:                   2
+Core(s) per socket:                   8
+Socket(s):                            1
+Stepping:                             0
+BogoMIPS:                             6388.06
+Flags:                                fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold v_vmsave_vmload umip vaes vpclmulqdq rdpid fsrm
+Virtualization:                       AMD-V
+Hypervisor vendor:                    Microsoft
+Virtualization type:                  full
+L1d cache:                            256 KiB (8 instances)
+L1i cache:                            256 KiB (8 instances)
+L2 cache:                             4 MiB (8 instances)
+L3 cache:                             16 MiB (1 instance)
+NUMA node(s):                         1
+NUMA node0 CPU(s):                    0-15
+Vulnerability Gather data sampling:   Not affected
+Vulnerability Itlb multihit:          Not affected
+Vulnerability L1tf:                   Not affected
+Vulnerability Mds:                    Not affected
+Vulnerability Meltdown:               Not affected
+Vulnerability Mmio stale data:        Not affected
+Vulnerability Reg file data sampling: Not affected
+Vulnerability Retbleed:               Not affected
+Vulnerability Spec rstack overflow:   Vulnerable: Safe RET, no microcode
+Vulnerability Spec store bypass:      Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:             Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:             Mitigation; Retpolines; IBPB conditional; IBRS_FW; STIBP always-on; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                  Not affected
+Vulnerability Tsx async abort:        Not affected
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       546Mi       6.6Gi       3.5Mi       533Mi       6.9Gi
+Swap:          2.0Gi          0B       2.0Gi
+g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Copyright (C) 2025 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+mpic++: Open MPI 5.0.10 (Language: C++)
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2026 NVIDIA Corporation
+Built on Thu_Mar_19_11:12:51_PM_PDT_2026
+Cuda compilation tools, release 13.2, V13.2.78
+Build cuda_13.2.r13.2/compiler.37668154_0
+Sat Dec 26 00:23:05 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 620.73.02              KMD Version: 621.24        CUDA UMD Version: 13.5     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3070 ...    On  |   00000000:01:00.0 Off |                  N/A |
+| N/A   48C    P0             34W /  130W |       0MiB /   8192MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+4a63767fc897d994692d5afe8764001d7fcd926e18ff1e8384d7d6dd057bedc3  benchmarks/analyze_mpi_phase3.py
+ab1334bc21395f82e824ee7dc70b555fa337135c8d90ebe9c767c52f103ea1fd  benchmarks/analyze_phase4.py
+a130fdc3f24b5e3562b13fde0e27b5709ced7cf957a769c12da81600c2a8c886  benchmarks/analyze_pingpong.py
+c2e437a8f18144a90d3e1bfd169828c06976675721454efb1db1e7b9ac42ec28  benchmarks/benchmark_openmp_comparison.sh
+6844a90a0419ba1129e23511246362d44978949cb1af386627f97604b2339c60  benchmarks/benchmark_openmp_diagonal.sh
+edd1fee87dcd7c60c0d8d49371c185248f83def240070099e381321722e04d88  benchmarks/benchmark_sequential.sh
+3e4689a9dffe7a7699e5091fab415bb2b28728fcfcc22253bf87aab0ce9df9b6  benchmarks/benchmark_tile_sizes.sh
+2d29541eecd57e1082870d83567f5cc344204d2ec9c88e675ce448843145c353  benchmarks/plot_results.py
+ca4a973a8b27e78bd6861b8a31465123798b7e91386278f990ffa1922f4632f0  benchmarks/profile_phase4.sh
+2d39b09d55f3d09556893c328ee5f5b8dd76d692e10a3e6a04c8c5f4aa55003c  benchmarks/run_alignment.py
+f5a0a9545eb2a2cabc070c5a4d3a75602d19e2c1f6e63da542861c442466940a  benchmarks/run_mpi_phase3.py
+8d1159a9a696f7f4fb20912ffbdecad0c59d98a28d6188aa415ae47ec7788a8f  benchmarks/run_phase4.py
+2a30f6de944bd8de89973ccd92d39451c937acc6fe28a6db7b73507097852434  benchmarks/summarize_nsys.py
+505e5e1d79395ff3919c680965c81997fe215f3e21184c9f70ac1a2bcb5abd1f  src/common/arguments.hpp
+9a4c8b5e0071f2444c926008054ed470e81202b82d6d7690b2ac6b7f1e984bc3  src/common/workload.hpp
+cfed12b846147544a42e5667c9c62aea953e1c07943b89b1dd11863aaea5a71b  src/cuda/common.cuh
+33ab494679e84ba26a747abbd5a9bba129a46009ad3c1c32c537866716a4a780  src/cuda/naive.cu
+6ca8660d59d020773a404f1174f7a61ef4d63fa2a9295c003e0470bdf0fd1343  src/cuda/tiled.cu
+290e4749805b7256451571da6c1aeffd25a69be894053ec447f56c215f37c3e1  src/mpi/hybrid_block.hpp
+c6a92e716c9d560472c41efe449eadad6992efa3642d19c4a0de8dabbd094b2a  src/mpi/pingpong.cpp
+eee298f0e7d8b863f7e52e231754696048accfaa197e38e19ce564afc5daf155  src/mpi/pipeline.cpp
+e08477950101fc20c272a2cb9e48637afe40a22dd75ed996f7417946aa274cb7  src/openmp/diagonal.cpp
+15849305dee650121ba77a2bb19a0991202b7c52ade6cd0be23cf3e7dc29684e  src/openmp/tiled.cpp
+23f8fb14e81faf088f7c54856a845358191c687cc1af6bd66c7ca86ae3eb9b66  src/sequential/main.cpp
+7863281c23507da3ff996fd07fa69747d523b932e69e338286a0802be69751c9  tests/demo_alignment.sh
+a098e65d34a68ab9a0db97ea68cc6648723bb198f855c9caea597b348d03f5e0  tests/test_alignment_regression.py
+c54163cbc6ea8f3c05b0d99be229f21d17f480113b685d2811c71c66473e5559  tests/test_mpi_pipeline.sh
+122091db7ffd830aff06dadadbc5f9ffc8b380534980c8cffe6501e1549d83c2  tests/test_openmp_diagonal.sh
+26780291fd5c3f5b9d7badc9a9cfffccad3c6a754dce1461e10e50485ca97dd9  tests/test_openmp_tiled.sh
+bc855ac0f7cac4d4707c953f0e1660d405e7d68caf5cd71f0c29590e2605debd  tests/test_sequential.sh
+7f9471aec11cabf5c268ce3966df175b84bec46eea1bb319d5ff573f9f1f5c39  Makefile
+0a393cf01e81d243053946b6bce704d75a1ab45846dd0fec0a7fbe00ef45ee60  /mnt/c/Users/ismai/OneDrive/Masaüstü/advanced programming-project/run_all.sh
+c19445139c3af95c14d446b8a72e997b1249c1f253ccab5b24366faf52032dbb  sequential
+25b7a3d9bb59e48f9d89748f0b0356573478bd0c6d1e481438cb1e1d8e03ce2d  openmp_diagonal
+123d237f1dd4a1668b7b3ff7bb0766c664e02d5897663501a66c06058dee9427  openmp_tiled
+afcb39e0b5d52233fb0701249b133aaeebcfc8519279fe07428d46ed42877524  mpi_hybrid
+79589cfbdda02bcec72689f72c4079aad05edf92d8d1cf6315c62476ab6ab7b3  mpi_pingpong
+8590da220115e4263d60b0b3fc821548a6035b7d9d2b238a72f09506ee6c29c3  mpi_pipeline
+da8632bcff5af82d5f4b3759c83073ab6d74bbe9cfa14816311d00e41be61ef4  cuda_naive
+87a9e701ff8b3e7c3cd3e6d3c730330d2eef69d716336f1ad7b71595323109f1  cuda_optimized
+87f22613eadd2906ee6e2a12c97af1f04210834a8f1b3ad2cf3fa54effd52985  cuda_tiled

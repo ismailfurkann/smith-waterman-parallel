@@ -1,0 +1,6 @@
+config,gpu_index,samples,median_gpu_util_pct,peak_gpu_util_pct
+cuda_naive,0,20,55.0,72
+cuda_optimized_32,0,11,42,100
+cuda_optimized_64,0,11,88,100
+cuda_tiled_32,0,11,64,100
+cuda_tiled_64,0,10,57.0,100

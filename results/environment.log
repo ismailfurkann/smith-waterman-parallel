@@ -1,0 +1,20 @@
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+6.6.87.2-microsoft-standard-WSL2
+CPU(s):                               16
+Model name:                           AMD Ryzen 7 5800H with Radeon Graphics
+Thread(s) per core:                   2
+Core(s) per socket:                   8
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       2.7Gi       2.1Gi       1.2Gi       4.1Gi       4.7Gi
+g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+GNU Make 4.4.1
+Open MPI v5.0.10
+Python 3.14.4
+#define _OPENMP 201511
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2026 NVIDIA Corporation
+Built on Thu_Mar_19_11:12:51_PM_PDT_2026
+Cuda compilation tools, release 13.2, V13.2.78
+Build cuda_13.2.r13.2/compiler.37668154_0
+name, driver_version, memory.total [MiB]
+NVIDIA GeForce RTX 3070 Laptop GPU, 621.24, 8192 MiB

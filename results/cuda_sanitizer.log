@@ -1,0 +1,8 @@
+CUDA memcheck, tile 32
+========= COMPUTE-SANITIZER
+========= Error: Failed to initialize WDDM debugger interface. Please run EnableDebuggerInterface.bat as an administrator
+========= 
+========= Error: Device not supported. Please refer to the "Supported Devices" section of the sanitizer documentation
+========= 
+best=24 i=102 j=51 checksum=33096 time=0.00172238
+========= ERROR SUMMARY: 2 errors

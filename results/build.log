@@ -1,0 +1,11 @@
++ make clean
+rm -f sequential openmp_diagonal openmp_tiled mpi_pingpong mpi_pipeline mpi_hybrid cuda_tiled
++ make -j4 'CXXFLAGS=-O3 -std=c++17 -fopenmp -Wall -Wextra -Wpedantic' 'MPIFLAGS=-O3 -std=c++17 -DOMPI_SKIP_MPICXX -Wall -Wextra -Wpedantic'
+g++ -O3 -std=c++17 -fopenmp -Wall -Wextra -Wpedantic src/sequential/main.cpp -o sequential
+g++ -O3 -std=c++17 -fopenmp -Wall -Wextra -Wpedantic src/openmp/diagonal.cpp -o openmp_diagonal
+g++ -O3 -std=c++17 -fopenmp -Wall -Wextra -Wpedantic src/openmp/tiled.cpp -o openmp_tiled
+mpic++ -O3 -std=c++17 -DOMPI_SKIP_MPICXX -Wall -Wextra -Wpedantic src/mpi/pingpong.cpp -o mpi_pingpong
+mpic++ -O3 -std=c++17 -DOMPI_SKIP_MPICXX -Wall -Wextra -Wpedantic src/mpi/pipeline.cpp -o mpi_pipeline
+mpic++ -O3 -std=c++17 -DOMPI_SKIP_MPICXX -Wall -Wextra -Wpedantic -fopenmp -DSW_HYBRID src/mpi/pipeline.cpp -o mpi_hybrid
++ make cuda 'NVCCFLAGS=-O3 -std=c++17 -arch=sm_86 -Xcompiler=-Wall,-Wextra'
+nvcc -O3 -std=c++17 -arch=sm_86 -Xcompiler=-Wall,-Wextra src/cuda/tiled.cu -o cuda_tiled

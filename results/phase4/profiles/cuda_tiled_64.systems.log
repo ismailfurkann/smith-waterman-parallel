@@ -1,0 +1,19 @@
+/home/ismail/.cache/sw-phase4-tools/nsight/opt/nvidia/nsight-systems/2025.6.3/bin/nsys profile --trace=cuda --sample=none --cpuctxsw=none --cuda-memory-usage=true --output=/mnt/c/Users/ismai/OneDrive/Masaüstü/advanced\ programming-project/results/phase4/profiles/cuda_tiled_64 ./cuda_tiled 20000 20000 1005699 64 
+best=59 i=8214 j=8263 checksum=866674980 time=0.0442373
+Collecting data...
+Generating '/tmp/nsys-report-ee16.qdstrm'
+[1/1] [0%                          ] cuda_tiled_64.nsys-rep[1/1] [0%                          ] cuda_tiled_64.nsys-rep[1/1] [5%                          ] cuda_tiled_64.nsys-rep[1/1] [===========52%              ] cuda_tiled_64.nsys-rep[1/1] [========================100%] cuda_tiled_64.nsys-rep[1/1] [========================100%] cuda_tiled_64.nsys-rep
+Generated:
+	/mnt/c/Users/ismai/OneDrive/Masaüstü/advanced programming-project/results/phase4/profiles/cuda_tiled_64.nsys-rep
+
+exit=0
+/home/ismail/.cache/sw-phase4-tools/nsight/opt/nvidia/nsight-systems/2025.6.3/bin/nsys stats --report cuda_api_sum\,cuda_gpu_kern_sum\,cuda_kern_exec_sum --format csv --output /mnt/c/Users/ismai/OneDrive/Masaüstü/advanced\ programming-project/results/phase4/profiles/cuda_tiled_64 /mnt/c/Users/ismai/OneDrive/Masaüstü/advanced\ programming-project/results/phase4/profiles/cuda_tiled_64.nsys-rep 
+Generating SQLite file /mnt/c/Users/ismai/OneDrive/Masaüstü/advanced programming-project/results/phase4/profiles/cuda_tiled_64.sqlite from /mnt/c/Users/ismai/OneDrive/Masaüstü/advanced programming-project/results/phase4/profiles/cuda_tiled_64.nsys-rep
+Processing [/mnt/c/Users/ismai/OneDrive/Masaüstü/advanced programming-project/results/phase4/profiles/cuda_tiled_64.sqlite] with [/home/ismail/.cache/sw-phase4-tools/nsight/opt/nvidia/nsight-systems/2025.6.3/host-linux-x64/reports/cuda_api_sum.py] to [/mnt/c/Users/ismai/OneDrive/Masaüstü/advanced programming-project/results/phase4/profiles/cuda_tiled_64_cuda_api_sum.csv]... PROCESSED
+
+Processing [/mnt/c/Users/ismai/OneDrive/Masaüstü/advanced programming-project/results/phase4/profiles/cuda_tiled_64.sqlite] with [/home/ismail/.cache/sw-phase4-tools/nsight/opt/nvidia/nsight-systems/2025.6.3/host-linux-x64/reports/cuda_gpu_kern_sum.py] to [/mnt/c/Users/ismai/OneDrive/Masaüstü/advanced programming-project/results/phase4/profiles/cuda_tiled_64_cuda_gpu_kern_sum.csv]... PROCESSED
+
+Processing [/mnt/c/Users/ismai/OneDrive/Masaüstü/advanced programming-project/results/phase4/profiles/cuda_tiled_64.sqlite] with [/home/ismail/.cache/sw-phase4-tools/nsight/opt/nvidia/nsight-systems/2025.6.3/host-linux-x64/reports/cuda_kern_exec_sum.py] to [/mnt/c/Users/ismai/OneDrive/Masaüstü/advanced programming-project/results/phase4/profiles/cuda_tiled_64_cuda_kern_exec_sum.csv]... PROCESSED
+
+
+exit=0

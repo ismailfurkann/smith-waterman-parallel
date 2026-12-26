@@ -1,0 +1,26 @@
+{
+  "n": 32000,
+  "m": 32000,
+  "ranks": 8,
+  "tc_s_per_cell": 1.326796875e-09,
+  "alpha_s": 5.19130500696282e-07,
+  "beta_s_per_byte": 1.6717521219814854e-10,
+  "int_bytes": 4,
+  "fit_min_bytes": 64,
+  "fit_max_bytes": 32768,
+  "smooth_optimum_rows": 21.158657425520946,
+  "integer_optimum_rows": 21,
+  "optimum_predicted_s": 0.17142640085721098,
+  "tested_heights": [
+    16,
+    21,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096
+  ]
+}

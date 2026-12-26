@@ -1,0 +1,4 @@
+UBSan PASS: /tmp/sw-course-checks.oqBXM4/diagonal 137 113 5; best=24 i=102 j=51 checksum=33096 time=0.000431166
+UBSan PASS: /tmp/sw-course-checks.oqBXM4/tiled 137 113 5 16; best=24 i=102 j=51 checksum=33096 time=0.00105884
+UBSan PASS: mpirun --bind-to none -np 4 /tmp/sw-course-checks.oqBXM4/pipeline 137 113 5 48; best=24 i=102 j=51 checksum=33096 time=0.000134868
+UBSan PASS: mpirun --bind-to none -np 4 /tmp/sw-course-checks.oqBXM4/hybrid 137 113 5 48 16; best=24 i=102 j=51 checksum=33096 time=0.00908714

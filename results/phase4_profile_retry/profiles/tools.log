@@ -1,0 +1,27 @@
+/home/ismail/.cache/sw-phase4-tools/nsight/opt/nvidia/nsight-systems/2025.6.3/bin/nsys
+NVIDIA Nsight Systems version 2025.6.3.541-256337736014v0
+General Check
+- Timestamp counter supported: Yes
+
+CPU Profiling Environment Check
+- Root privilege: disabled
+- Linux Kernel Paranoid Level: 2 (some features maybe not available)
+- Linux Distribution: Ubuntu
+- Linux Kernel Version (6.6.87.2-microsoft-standard-WSL2): OK
+- Linux perf_event_open syscall available: OK
+- Sampling trigger event available: OK
+- Intel(c) Last Branch Record support: Not Available
+- CPU Profiling Environment (process-tree): OK
+- CPU Profiling Environment (system-wide): Fail
+
+See the product documentation at https://docs.nvidia.com/nsight-systems for more information,
+including information on how to set the Linux Kernel Paranoid Level.
+Possible --gpu-metrics-devices values are:
+	0: Ampere GA104 | NVIDIA GeForce RTX 3070 Laptop GPU PCI[0000:01:00.0]
+	all: Select all supported GPUs
+	cuda-visible: Select GPUs that match CUDA_VISIBLE_DEVICES
+	none: Disable GPU Metrics [Default]
+/home/ismail/.cache/sw-phase4-tools/nsight/opt/nvidia/nsight-compute/2026.1.1/ncu
+NVIDIA (R) Nsight Compute Command Line Profiler
+Copyright (c) 2018-2026 NVIDIA Corporation
+Version 2026.1.1.0 (build 37634170) (public-release)

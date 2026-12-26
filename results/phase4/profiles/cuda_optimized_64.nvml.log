@@ -1,0 +1,4 @@
+./cuda_optimized 100000 100000 1005699 64 
+best=66 i=21437 j=12373 checksum=214915574 time=0.691685
+
+exit=0

@@ -1,0 +1,15 @@
+config,rank,openmp_thread,actual_cpu
+affinity_probe/mpi_hybrid/1x2/B137,0,0,0
+affinity_probe/mpi_hybrid/1x2/B137,0,1,2
+affinity_probe/mpi_hybrid/1x4/B137,0,0,0
+affinity_probe/mpi_hybrid/1x4/B137,0,1,2
+affinity_probe/mpi_hybrid/1x4/B137,0,2,4
+affinity_probe/mpi_hybrid/1x4/B137,0,3,6
+affinity_probe/mpi_hybrid/1x8/B137,0,0,0
+affinity_probe/mpi_hybrid/1x8/B137,0,1,2
+affinity_probe/mpi_hybrid/1x8/B137,0,2,4
+affinity_probe/mpi_hybrid/1x8/B137,0,3,6
+affinity_probe/mpi_hybrid/1x8/B137,0,4,8
+affinity_probe/mpi_hybrid/1x8/B137,0,5,10
+affinity_probe/mpi_hybrid/1x8/B137,0,6,12
+affinity_probe/mpi_hybrid/1x8/B137,0,7,14

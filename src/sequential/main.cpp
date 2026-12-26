@@ -1,4 +1,3 @@
-
 #include <iostream>
 #include <string>
 #include <algorithm>
@@ -6,23 +5,9 @@
 #include <vector>
 #include <omp.h>
 
+#include "../common/arguments.hpp"
+
 using namespace std;
-
-static uint32_t fmix32(uint32_t x)
-{
-    x ^= x >> 16;
-    x *= 0x85EBCA6Bu;
-    x ^= x >> 13;
-    x *= 0xC2B2AE35u;
-    x ^= x >> 16;
-
-    return x;
-}
-
-static char seq_char(uint32_t sid, uint32_t k)
-{
-    return "ACGT"[fmix32(sid ^ (k * 0x9E3779B9u)) >> 30];
-}
 
 int main(int argc, char* argv[])
 {
@@ -32,35 +17,28 @@ int main(int argc, char* argv[])
         return 1;
     }
 
-    int N = stoi(argv[1]);
-    int M = stoi(argv[2]);
-    uint32_t id = stoul(argv[3]);
-
-    if (N < 1 || M < 1)
+    int N, M;
+    uint32_t id;
+    if (!sw::parse_problem(argv + 1, N, M, id))
     {
+        cerr << sw::problem_error << endl;
         return 1;
     }
 
     uint32_t seed = 1000u * id + 17u;
 
-    int matches[] = {2, 3, 2, 3, 2, 3, 2, 3};
-    int mismatches[] = {-3, -3, -2, -4, -4, -3, -3, -4};
-    int gaps[] = {-4, -5, -4, -5, -3, -6, -5, -6};
-
-    int match = matches[id % 8];
-    int mismatch = mismatches[id % 8];
-    int gap = gaps[id % 8];
+    const auto [match, mismatch, gap] = sw::scoring(id);
 
     string A, B;
 
     for (int k = 1; k <= N; k++)
     {
-        A += seq_char(2 * seed, k);
+        A += sw::seq_char(2 * seed, k);
     }
 
     for (int k = 1; k <= M; k++)
     {
-        B += seq_char(2 * seed + 1, k);
+        B += sw::seq_char(2 * seed + 1, k);
     }
 
     vector<int> previous(M + 1, 0);

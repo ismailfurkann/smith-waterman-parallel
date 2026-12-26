@@ -1,0 +1,6 @@
+OMP_WAIT_POLICY unset; OMP_PLACES=cores; OMP_PROC_BIND=close
+Default wait policy trial 1/5 (11 verified)
+Default wait policy trial 2/5 (11 verified)
+Default wait policy trial 3/5 (11 verified)
+Default wait policy trial 4/5 (11 verified)
+Default wait policy trial 5/5 (11 verified)

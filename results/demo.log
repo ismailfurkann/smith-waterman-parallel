@@ -1,0 +1,14 @@
+$ ./sequential 137 113 5
+best=24 i=102 j=51 checksum=33096 time=2.2293e-05
+$ env OMP_NUM_THREADS=4 ./openmp_diagonal 137 113 5
+best=24 i=102 j=51 checksum=33096 time=0.000665834
+$ env OMP_NUM_THREADS=4 ./openmp_tiled 137 113 5 16
+best=24 i=102 j=51 checksum=33096 time=0.000774252
+$ mpirun --bind-to none -np 4 ./mpi_pipeline 137 113 5 48
+best=24 i=102 j=51 checksum=33096 time=8.4591e-05
+$ env OMP_NUM_THREADS=2 mpirun --bind-to none -np 4 ./mpi_hybrid 137 113 5 48 16
+best=24 i=102 j=51 checksum=33096 time=0.00431234
+$ ./cuda_tiled 137 113 5 32
+best=24 i=102 j=51 checksum=33096 time=0.00176256
+$ ./cuda_tiled 137 113 5 64
+best=24 i=102 j=51 checksum=33096 time=0.00177866

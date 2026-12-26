@@ -1,0 +1,138 @@
++ make -j4
+g++ -O3 -std=c++17 -fopenmp src/sequential/main.cpp -o sequential
+g++ -O3 -std=c++17 -fopenmp src/openmp/diagonal.cpp -o openmp_diagonal
+g++ -O3 -std=c++17 -fopenmp src/openmp/tiled.cpp -o openmp_tiled
+mpic++ -O3 -std=c++17 -DOMPI_SKIP_MPICXX src/mpi/pingpong.cpp -o mpi_pingpong
+mpic++ -O3 -std=c++17 -DOMPI_SKIP_MPICXX src/mpi/pipeline.cpp -o mpi_pipeline
+mpic++ -O3 -std=c++17 -DOMPI_SKIP_MPICXX -fopenmp -DSW_HYBRID src/mpi/pipeline.cpp -o mpi_hybrid
++ for suite in sequential openmp_diagonal openmp_tiled mpi_pipeline
++ bash tests/test_sequential.sh
+make: 'sequential' is up to date.
+best=4 i=3 j=5 checksum=53 time=3.91003e-07
+PASS: 10x10
+best=22 i=356 j=813 checksum=1026557 time=0.0015671
+PASS: 1000x1000
+best=24 i=1994 j=2135 checksum=6187447 time=0.00821176
+PASS: 2000x3000
+best=32 i=4969 j=18131 checksum=411094352 time=0.530417
+PASS: 20000x20000
+All sequential tests passed.
++ for suite in sequential openmp_diagonal openmp_tiled mpi_pipeline
++ bash tests/test_openmp_diagonal.sh
+make: 'sequential' is up to date.
+make: 'openmp_diagonal' is up to date.
+PASS: 10x10, ID=0, Threads=4
+PASS: 1000x1000, ID=0, Threads=4
+PASS: 2000x3000, ID=0, Threads=4
+PASS: 20000x20000, ID=0, Threads=4
+PASS: 1000x1000, ID=1005699, Threads=1
+PASS: 1x1, ID=0, Threads=1
+PASS: 1x17, ID=1005699, Threads=1
+PASS: 17x1, ID=1005699, Threads=1
+PASS: 37x53, ID=1005699, Threads=1
+PASS: 1000x1000, ID=1005699, Threads=2
+PASS: 1x1, ID=0, Threads=2
+PASS: 1x17, ID=1005699, Threads=2
+PASS: 17x1, ID=1005699, Threads=2
+PASS: 37x53, ID=1005699, Threads=2
+PASS: 1000x1000, ID=1005699, Threads=4
+PASS: 1x1, ID=0, Threads=4
+PASS: 1x17, ID=1005699, Threads=4
+PASS: 17x1, ID=1005699, Threads=4
+PASS: 37x53, ID=1005699, Threads=4
+PASS: 1000x1000, ID=1005699, Threads=8
+PASS: 1x1, ID=0, Threads=8
+PASS: 1x17, ID=1005699, Threads=8
+PASS: 17x1, ID=1005699, Threads=8
+PASS: 37x53, ID=1005699, Threads=8
+PASS: 1000x1000, ID=1005699, Threads=16
+PASS: 1x1, ID=0, Threads=16
+PASS: 1x17, ID=1005699, Threads=16
+PASS: 17x1, ID=1005699, Threads=16
+PASS: 37x53, ID=1005699, Threads=16
+All OpenMP diagonal tests passed.
++ for suite in sequential openmp_diagonal openmp_tiled mpi_pipeline
++ bash tests/test_openmp_tiled.sh
+make: 'sequential' is up to date.
+make: 'openmp_tiled' is up to date.
+PASS: 10x10, ID=0, Threads=4, Tile=4
+PASS: 1000x1000, ID=0, Threads=4, Tile=32
+PASS: 2000x3000, ID=0, Threads=4, Tile=64
+PASS: 20000x20000, ID=0, Threads=4, Tile=64
+PASS: 1000x1000, ID=1005699, Threads=1, Tile=32
+PASS: 1x1, ID=0, Threads=1, Tile=64
+PASS: 1x17, ID=1005699, Threads=1, Tile=4
+PASS: 17x1, ID=1005699, Threads=1, Tile=4
+PASS: 37x53, ID=1005699, Threads=1, Tile=7
+PASS: 13x19, ID=1005699, Threads=1, Tile=1
+PASS: 1000x1000, ID=1005699, Threads=2, Tile=32
+PASS: 1x1, ID=0, Threads=2, Tile=64
+PASS: 1x17, ID=1005699, Threads=2, Tile=4
+PASS: 17x1, ID=1005699, Threads=2, Tile=4
+PASS: 37x53, ID=1005699, Threads=2, Tile=7
+PASS: 13x19, ID=1005699, Threads=2, Tile=1
+PASS: 1000x1000, ID=1005699, Threads=4, Tile=32
+PASS: 1x1, ID=0, Threads=4, Tile=64
+PASS: 1x17, ID=1005699, Threads=4, Tile=4
+PASS: 17x1, ID=1005699, Threads=4, Tile=4
+PASS: 37x53, ID=1005699, Threads=4, Tile=7
+PASS: 13x19, ID=1005699, Threads=4, Tile=1
+PASS: 1000x1000, ID=1005699, Threads=8, Tile=32
+PASS: 1x1, ID=0, Threads=8, Tile=64
+PASS: 1x17, ID=1005699, Threads=8, Tile=4
+PASS: 17x1, ID=1005699, Threads=8, Tile=4
+PASS: 37x53, ID=1005699, Threads=8, Tile=7
+PASS: 13x19, ID=1005699, Threads=8, Tile=1
+PASS: 1000x1000, ID=1005699, Threads=16, Tile=32
+PASS: 1x1, ID=0, Threads=16, Tile=64
+PASS: 1x17, ID=1005699, Threads=16, Tile=4
+PASS: 17x1, ID=1005699, Threads=16, Tile=4
+PASS: 37x53, ID=1005699, Threads=16, Tile=7
+PASS: 13x19, ID=1005699, Threads=16, Tile=1
+All OpenMP tiled tests passed.
++ for suite in sequential openmp_diagonal openmp_tiled mpi_pipeline
++ bash tests/test_mpi_pipeline.sh
+make: 'sequential' is up to date.
+make: 'mpi_pipeline' is up to date.
+PASS: 10x10, ID=0, Ranks=2, Block=4
+PASS: 1000x1000, ID=0, Ranks=4, Block=64
+PASS: 2000x3000, ID=0, Ranks=4, Block=128
+PASS: 20000x20000, ID=0, Ranks=4, Block=256
+PASS: 1000x1000, ID=1005699, Ranks=1, Block=64
+PASS: 1x1, ID=0, Ranks=1, Block=4
+PASS: 1x17, ID=1005699, Ranks=1, Block=4
+PASS: 17x1, ID=1005699, Ranks=1, Block=4
+PASS: 37x53, ID=1005699, Ranks=1, Block=7
+PASS: 13x19, ID=1005699, Ranks=1, Block=1
+PASS: 1000x1000, ID=1005699, Ranks=2, Block=64
+PASS: 1x1, ID=0, Ranks=2, Block=4
+PASS: 1x17, ID=1005699, Ranks=2, Block=4
+PASS: 17x1, ID=1005699, Ranks=2, Block=4
+PASS: 37x53, ID=1005699, Ranks=2, Block=7
+PASS: 13x19, ID=1005699, Ranks=2, Block=1
+PASS: 1000x1000, ID=1005699, Ranks=4, Block=64
+PASS: 1x1, ID=0, Ranks=4, Block=4
+PASS: 1x17, ID=1005699, Ranks=4, Block=4
+PASS: 17x1, ID=1005699, Ranks=4, Block=4
+PASS: 37x53, ID=1005699, Ranks=4, Block=7
+PASS: 13x19, ID=1005699, Ranks=4, Block=1
+PASS: 1000x1000, ID=1005699, Ranks=8, Block=64
+PASS: 1x1, ID=0, Ranks=8, Block=4
+PASS: 1x17, ID=1005699, Ranks=8, Block=4
+PASS: 17x1, ID=1005699, Ranks=8, Block=4
+PASS: 37x53, ID=1005699, Ranks=8, Block=7
+PASS: 13x19, ID=1005699, Ranks=8, Block=1
+All MPI pipeline tests passed.
++ python3 -B benchmarks/run_alignment.py verify --cpu-only
+PASS 1x1, ID=0: best=0 i=1 j=1 checksum=0 (4 comparisons)
+PASS 1x19, ID=1: best=3 i=1 j=1 checksum=6 (4 comparisons)
+PASS 23x1, ID=2: best=2 i=4 j=1 checksum=12 (4 comparisons)
+PASS 7x4, ID=3: best=6 i=3 j=3 checksum=24 (4 comparisons)
+PASS 2x71, ID=4: best=4 i=2 j=26 checksum=95 (4 comparisons)
+PASS 37x53, ID=5: best=21 i=8 j=35 checksum=3756 (9 comparisons)
+PASS 67x129, ID=6: best=11 i=59 j=47 checksum=7236 (4 comparisons)
+PASS 130x63, ID=7: best=24 i=16 j=13 checksum=13249 (4 comparisons)
+PASS 1000x1000, ID=0: best=22 i=356 j=813 checksum=1026557 (4 comparisons)
+PASS 2000x3000, ID=1005699: best=53 i=129 j=1290 checksum=13076564 (4 comparisons)
+PASS 20000x20000, ID=0: best=32 i=4969 j=18131 checksum=411094352 (4 comparisons)
+All 49 comparisons passed.

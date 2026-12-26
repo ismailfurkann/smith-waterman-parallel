@@ -1,0 +1,7 @@
+/home/ismail/.cache/sw-phase4-tools/nsight/opt/nvidia/nsight-compute/2026.1.1/ncu --set basic --section MemoryWorkloadAnalysis --kernel-name regex:cell_wave --launch-skip 19999 --launch-count 1 --export /mnt/c/Users/ismai/OneDrive/Masaüstü/advanced\ programming-project/results/phase4/profiles/cuda_naive ./cuda_naive 20000 20000 1005699 
+==PROF== Connected to process 5836 (/tmp/sw-phase4-build.jwwIq1/cuda_naive)
+==ERROR== ERR_NVGPUCTRPERM - The user does not have permission to access NVIDIA GPU Performance Counters on the target device 0. For instructions on enabling permissions and to get more information see https://developer.nvidia.com/ERR_NVGPUCTRPERM
+best=59 i=8214 j=8263 checksum=866674980 time=15.0701
+==PROF== Disconnected from process 5836
+
+exit=1

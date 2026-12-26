@@ -2,3 +2,13 @@
 /sequential
 /openmp_diagonal
 /openmp_tiled
+/mpi_pingpong
+/mpi_pipeline
+/mpi_hybrid
+/cuda_tiled
+/cuda_naive
+/cuda_optimized
+__pycache__/
+/.venv/
+/Smith_Waterman_Ismail_Furkan_Altug_1005699.zip
+/results/**/profiles/*.sqlite

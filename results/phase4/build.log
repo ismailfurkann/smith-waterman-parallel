@@ -1,0 +1,26 @@
+g++ -O3 -std=c++17 -fopenmp src/sequential/main.cpp -o sequential
+g++ -O3 -std=c++17 -fopenmp src/openmp/diagonal.cpp -o openmp_diagonal
+g++ -O3 -std=c++17 -fopenmp src/openmp/tiled.cpp -o openmp_tiled
+mpic++ -O3 -std=c++17 -DOMPI_SKIP_MPICXX src/mpi/pingpong.cpp -o mpi_pingpong
+mpic++ -O3 -std=c++17 -DOMPI_SKIP_MPICXX src/mpi/pipeline.cpp -o mpi_pipeline
+mpic++ -O3 -std=c++17 -DOMPI_SKIP_MPICXX -fopenmp -DSW_HYBRID src/mpi/pipeline.cpp -o mpi_hybrid
+nvcc -O3 -std=c++17 -arch=sm_86 src/cuda/naive.cu -o cuda_naive
+nvcc -O3 -std=c++17 -arch=sm_86 src/cuda/tiled.cu -o cuda_tiled
+nvcc -O3 -std=c++17 -arch=sm_86 -DSW_CUDA_CACHE_SEQUENCES src/cuda/tiled.cu -o cuda_optimized
+/usr/bin/x86_64-linux-gnu-ld.bfd: cannot find -lcudadevrt: No such file or directory
+/usr/bin/x86_64-linux-gnu-ld.bfd: cannot find -lcudart_static: No such file or directory
+collect2: error: ld returned 1 exit status
+make: *** [Makefile:34: cuda_naive] Error 1
+make: *** Waiting for unfinished jobs....
+/usr/bin/x86_64-linux-gnu-ld.bfd: cannot find -lcudadevrt: No such file or directory
+/usr/bin/x86_64-linux-gnu-ld.bfd: cannot find -lcudart_static: No such file or directory
+collect2: error: ld returned 1 exit status
+make: *** [Makefile:37: cuda_tiled] Error 1
+/usr/bin/x86_64-linux-gnu-ld.bfd: cannot find -lcudadevrt: No such file or directory
+/usr/bin/x86_64-linux-gnu-ld.bfd: cannot find -lcudart_static: No such file or directory
+collect2: error: ld returned 1 exit status
+make: *** [Makefile:40: cuda_optimized] Error 1
+make: Nothing to be done for 'all'.
+nvcc -O3 -std=c++17 -arch=sm_86 src/cuda/naive.cu -o cuda_naive
+nvcc -O3 -std=c++17 -arch=sm_86 src/cuda/tiled.cu -o cuda_tiled
+nvcc -O3 -std=c++17 -arch=sm_86 -DSW_CUDA_CACHE_SEQUENCES src/cuda/tiled.cu -o cuda_optimized

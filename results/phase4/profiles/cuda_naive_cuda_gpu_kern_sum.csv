@@ -1,0 +1,3 @@
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+100.0,124694355,39999,3117.4,3233.0,2208,3680,364.2,"<unnamed>::cell_wave(const char *, const char *, int, sw::Scoring, int, int, int, unsigned long, int *, sw::gpu::Partial *)"
+0.0,2304,1,2304.0,2304.0,2304,2304,0.0,"void sw::gpu::finish_alignment<(int)256>(const sw::gpu::Partial *, int, int, sw::gpu::Alignment *)"

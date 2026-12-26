@@ -1,0 +1,3 @@
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+100.0,38828977,1249,31088.1,28726.0,12439,54535,13273.9,"void <unnamed>::tile_wave<(int)32, (bool)0>(const char *, const char *, int, int, sw::Scoring, int, int, unsigned long, int *, int *, sw::gpu::Partial *)"
+0.0,3558,1,3558.0,3558.0,3558,3558,0.0,"void sw::gpu::finish_alignment<(int)256>(const sw::gpu::Partial *, int, int, sw::gpu::Alignment *)"

@@ -1,0 +1,9 @@
+g++ -O3 -std=c++17 -fopenmp src/sequential/main.cpp -o sequential
+g++ -O3 -std=c++17 -fopenmp src/openmp/diagonal.cpp -o openmp_diagonal
+g++ -O3 -std=c++17 -fopenmp src/openmp/tiled.cpp -o openmp_tiled
+mpic++ -O3 -std=c++17 -DOMPI_SKIP_MPICXX src/mpi/pingpong.cpp -o mpi_pingpong
+mpic++ -O3 -std=c++17 -DOMPI_SKIP_MPICXX src/mpi/pipeline.cpp -o mpi_pipeline
+mpic++ -O3 -std=c++17 -DOMPI_SKIP_MPICXX -fopenmp -DSW_HYBRID src/mpi/pipeline.cpp -o mpi_hybrid
+/home/ismail/.cache/sw-phase4-tools/cuda/bin/nvcc -O3 -std=c++17 -arch=sm_86 src/cuda/naive.cu -o cuda_naive
+/home/ismail/.cache/sw-phase4-tools/cuda/bin/nvcc -O3 -std=c++17 -arch=sm_86 src/cuda/tiled.cu -o cuda_tiled
+/home/ismail/.cache/sw-phase4-tools/cuda/bin/nvcc -O3 -std=c++17 -arch=sm_86 -DSW_CUDA_CACHE_SEQUENCES src/cuda/tiled.cu -o cuda_optimized
